@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gemini Chat</title>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+
+<style>
+body{font-family:Arial;background:#eee}
+.chat{width:450px;margin:40px auto;padding:20px;background:white}
+#messages{height:400px;overflow-y:auto;border:1px solid #ccc;padding:12px}
+input{width:75%;padding:12px}
+button{padding:12px;cursor:pointer}
+#messages p{line-height:1.5}
+#messages pre{background:#eee;padding:10px;overflow-x:auto}
+#messages code{background:#eee;padding:2px}
+</style>
+</head>
+
+<body>
+<div class="chat">
+<h2>Gemini Chat 🤖</h2>
+<div id="messages"></div>
+<input id="msg" placeholder="Ask something...">
+<button onclick="send()">Send</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
